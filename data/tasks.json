@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "First task",
+    "completed": false,
+    "priority": "high",
+    "createdAt": "2026-01-30T15:29:26.147Z"
+  }
+]
